@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "type": "subdomain",
+    "name": "api.example.com",
+    "exposure": 0.9,
+    "patch_age": 30,
+    "exploit_available": true
+  },
+  {
+    "id": 2,
+    "type": "port",
+    "name": "80",
+    "exposure": 0.7,
+    "patch_age": 10,
+    "exploit_available": false
+  },
+  {
+    "id": 3,
+    "type": "cloud_bucket",
+    "name": "s3://example-bucket",
+    "exposure": 0.8,
+    "patch_age": 50,
+    "exploit_available": true
+  },
+  {
+    "id": 4,
+    "type": "subdomain",
+    "name": "dev.example.com",
+    "exposure": 0.6,
+    "patch_age": 5,
+    "exploit_available": false
+  },
+  {
+    "id": 5,
+    "type": "port",
+    "name": "443",
+    "exposure": 0.5,
+    "patch_age": 0,
+    "exploit_available": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "asset_id": 1,
+    "cve": "CVE-2023-1234",
+    "severity": 8.5,
+    "exploitability": 0.9,
+    "impact": 0.8
+  },
+  {
+    "id": 2,
+    "asset_id": 2,
+    "cve": "CVE-2023-5678",
+    "severity": 5.0,
+    "exploitability": 0.5,
+    "impact": 0.4
+  },
+  {
+    "id": 3,
+    "asset_id": 3,
+    "cve": "CVE-2023-9012",
+    "severity": 9.0,
+    "exploitability": 1.0,
+    "impact": 0.9
+  },
+  {
+    "id": 4,
+    "asset_id": 4,
+    "cve": "CVE-2023-3456",
+    "severity": 4.0,
+    "exploitability": 0.3,
+    "impact": 0.3
+  },
+  {
+    "id": 5,
+    "asset_id": 5,
+    "cve": "CVE-2023-7890",
+    "severity": 2.0,
+    "exploitability": 0.1,
+    "impact": 0.1
+  }
+]
